@@ -65,7 +65,7 @@ blinkit/
 │   ├── sales_by_fat_content.png
 │   ├── sales_by_item_type.png
 │   ├── sales_by_outlet_type.png
-│   └── dashboard_overview.png       # Placeholder for Power BI report screenshot
+│   └── blinkit_page-0001.jpg        # Power BI executive dashboard preview
 ├── dashboard/                       # Power BI project templates & reports
 │   └── blinkit.pbit                 # Data model & interactive layout template
 ├── data/                            # Raw and processed datasets
@@ -163,16 +163,9 @@ Avg Rating  = AVERAGE('BlinkIT Grocery Data'[Rating])
 * **Clustered Bar & Line Charts:** Category performance and timeline analysis across outlet establishment years.
 * **Interactive Slicers:** Dynamic filters for Outlet Location Type, Outlet Size, and Item Categories.
 
-```
-+------------------------------------------------------------------------------------+
-|                                DASHBOARD PREVIEW                                   |
-|                                                                                    |
-|            [ Drop your exported Power BI report screenshot here: ]                 |
-|                     assets/dashboard_overview.png                                  |
-|                                                                                    |
-+------------------------------------------------------------------------------------+
-```
-*(To add your screenshot: Export your report page as an image or PDF from Power BI Desktop and save it as `assets/dashboard_overview.png`)*
+<p align="center">
+  <img src="assets/blinkit_page-0001.jpg" alt="BlinkIT Power BI Executive Dashboard" width="100%">
+</p>
 
 ---
 
@@ -186,8 +179,8 @@ Avg Rating  = AVERAGE('BlinkIT Grocery Data'[Rating])
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/blinkit-analytics.git
-cd blinkit
+git clone https://github.com/Roronoa-Zoro-777/BlinkIt-Sales-Analysis.git
+cd BlinkIt-Sales-Analysis
 ```
 
 ### 2. Set Up Python Environment
