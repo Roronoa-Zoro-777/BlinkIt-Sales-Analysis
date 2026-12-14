@@ -1,5 +1,9 @@
 # 🛒 BlinkIT Grocery Sales & Inventory Analytics
 
+<p align="center">
+  <img src="assets/blinkit_page-0001.jpg" alt="BlinkIT Power BI Executive Dashboard" width="100%">
+</p>
+
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-CC292B?logo=microsoft-sql-server&logoColor=white)](https://www.microsoft.com/sql-server)
 [![Power BI](https://img.shields.io/badge/Power%20BI-Desktop-F2C811?logo=power-bi&logoColor=black)](https://powerbi.microsoft.com/)
@@ -163,9 +167,7 @@ Avg Rating  = AVERAGE('BlinkIT Grocery Data'[Rating])
 * **Clustered Bar & Line Charts:** Category performance and timeline analysis across outlet establishment years.
 * **Interactive Slicers:** Dynamic filters for Outlet Location Type, Outlet Size, and Item Categories.
 
-<p align="center">
-  <img src="assets/blinkit_page-0001.jpg" alt="BlinkIT Power BI Executive Dashboard" width="100%">
-</p>
+
 
 ---
 
